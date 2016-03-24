@@ -6,10 +6,3 @@
 > [Regras de negócio](Regras-de-negócio)
 
 > [Diagramas de Caso de Uso](Diagramas-de-caso-de-uso)
-
-### Equipe do projeto:
-
-Membro|Usuário no git
------------- | -------------
-Emilie Morais|[@Emiliemorais](https://github.com/Emiliemorais)
-Ítalo Paiva|[@italopaiva](https://github.com/italopaiva)
