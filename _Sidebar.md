@@ -1,46 +1,15 @@
-##### SiMCTA - Artefatos
+#### SiMCTA - Artefatos
+> [Glossário](Glossário)
 
->>[Manual de Usuário](https://drive.google.com/file/d/0B28JW3Vcm0jLdG5ZektyTkc1RTQ/view?usp=sharing)
+> [Requisitos e rastreabilidade](https://github.com/italopaiva/SiMCTA/wiki/Requisitos-e-rastreabilidade)
 
->**Projeto**
->> [Documento de Visão](https://github.com/italopaiva/SiMCTA/wiki/Documento-de-Vis%C3%A3o)
+> [Regras de negócio](Regras-de-negócio)
 
->> [Glossário](Glossário)
+> [Diagramas de Caso de Uso](Diagramas-de-caso-de-uso)
 
->> [Requisitos e rastreabilidade](https://github.com/italopaiva/SiMCTA/wiki/Requisitos-e-rastreabilidade)
+### Equipe do projeto:
 
->> [Plano de Desenvolvimento de Software](https://github.com/italopaiva/SiMCTA/wiki/Plano-de-Desenvolvimento-de-Software)
-
->> [Plano de Gerência de Configuração](Plano-de-Gerenciamento-da-Configuração)
-
->> [Regras de negócio](Regras-de-negócio)
-
->> [Especificação Suplementar](Especificação-Suplementar)
-
->> [Documento de Arquitetura](Documento-de-arquitetura)
-
->> [Diagramas de sequência de sistema](Diagramas-de-sequência-de-sistema)
-
->> [Contratos de Operações](Contrato-de-Operações)
-
->> [Folha de estilos](Folha-de-estilos)
-
->**Releases**
-
->> [1ª Release](Release-1)
-
->> [2ª Release](Release-2)
-
->**Iterações**
-
->> [1ª Iteração](Iteração-1)
-
->> [2ª Iteração](Iteração-2)
-
->> [3ª Iteração](Iteração-3)
-
->> [4ª Iteração](Iteração-4)
-
->> [5ª Iteração](Iteração-5)
-
->> [6ª Iteração](Iteração-6)
+Membro|Usuário no git
+------------ | -------------
+Emilie Morais|[@Emiliemorais](https://github.com/Emiliemorais)
+Ítalo Paiva|[@italopaiva](https://github.com/italopaiva)
