@@ -5,7 +5,7 @@
 ##### SiMCTA - Artefatos
 > [Glossário](Glossário)
 
-> [Requisitos e rastreabilidade](https://github.com/italopaiva/SiMCTA/wiki/Requisitos-e-rastreabilidade)
+> [Requisitos e rastreabilidade](Requisitos-e-rastreabilidade)
 
 > [Regras de negócio](Regras-de-negócio)
 
