@@ -2,18 +2,19 @@
 
 ##  ***SiMCTA***
    
-### **Versão 1.0**
+### **Versão 1.1**
 
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 07/10/2015|1.0|Criação do documento|Emilie Morais
+29/03/2016|1.1|Remoção de termos não utilizados|Emilie Morais
 
 #### 1. Introdução
 Neste documento é apresentado os principais termos utilizados no domínio do SimCTA.
 
 ##### 1.1               Finalidade
-A finalidade do documento é definir os termos de domínio de modo a 
+A finalidade do documento é definir os termos de domínio de modo a auxiliar no entendimento do contexto.
 
 ##### 1.2               Escopo
 Este Glossário influencia nos seguintes artefatos:
@@ -46,35 +47,23 @@ O documento está organizado em subseções, onde cada subseção é um termo. P
 
 **Definição:** Termo referente a ocorrência de um curso em um determinado período, em um determinado turno, com um conjunto único de alunos.
 
-##### 2.4 Certificado
-
-**Definição:** Termo referente a uma declaração de conclusão do curso por um aluno.
-##### 2.5 Lista de chamada
-
-**Definição:** Termo referente a uma lista com os alunos de uma turma para registro da presença em aula.
-
-**Informação adicional:** Esse termo é pertencente ao domínio, pois o sistema deve gerar a lista de chamada das turmas.
-
-**Exemplo de lista de chamada:** 
-![lista](http://i.imgur.com/w7GFDTr.png)
-
-##### 2.6 Notas
+##### 2.4 Notas
 
 **Definição:** Termo referente a valores atribuídos ao aluno que refletem o seu desempenho no curso.
 
 **Informação adicional:** Esse termo é pertencente ao domínio, pois o sistema deve registrar as notas dos alunos que variam de 0 a 10.
-##### 2.7 Faltas
+##### 2.5 Faltas
 
 **Definição:** Termo que representa a quantidade de dias em que o aluno esteve ausente nas aulas.
 
 **Informação adicional:** Esse termo é pertencente ao domínio, pois o sistema deve registrar a quantidade de faltas dos alunos.
 
-##### 2.8 Tipo de pagamento
+##### 2.6 Tipo de pagamento
 **Definição:** Termo que está relacionado ao parcelamento do pagamento.
 
 **Exemplo:** À vista ou parcelado.
 
-##### 2.9 Forma de pagamento
+##### 2.7 Forma de pagamento
 **Definição:** Termo que está relacionado ao meio utilizado para efetuação do pagamento.
 
 **Exemplo:** Dinheiro, Cartão ou Cheque.
