@@ -1,1 +1,1 @@
-[Cadastrar Curso](UC01---Cadastrar-Curso)
+[Cadastrar Curso](Cadastrar-Curso)
