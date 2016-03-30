@@ -1,32 +1,13 @@
-# **Especificação de caso de Uso - Cadastrar Professor**
-
-##  ***SiMCTA***
-   
-### **Versão 1.0**
-
-### Histórico da Revisão
-Data|Versão|Descrição|Autor
------|------|---------|-------
-22/10/2015| 1.0 |Criação da especificação | Emilie Morais
-
-#### 1. Caso de Uso: UC14 - Cadastrar Professor
+#### 1. Cadastrar Professor
 
 ##### 1.1 Breve Descrição
 Este caso de uso permite ao Funcionário cadastrar um professor para que possa associá-lo a uma turma.
 
-##### 1.2 Escopo
-Sistema SiMCTA
-##### 1.3 Nível
-Objetivo do usuário
-##### 1.4 Ator Principal
-Funcionário.
-#### 2. Pré-Condições
-Não há pré-condições.
-#### 3. Pós-Condições
+#### 2. Pós-Condições
 O professor deve estar cadastrado.
 
-#### 4. Fluxo de Eventos
-##### 4.1 Fluxo Básico
+#### 3. Fluxo de Eventos
+##### 3.1 Fluxo Básico
 Ator | Sistema
 -----|----
  1. Seleciona a opção que permite cadastrar um professor| 
@@ -36,6 +17,6 @@ Ator | Sistema
  | 5. Registra o cadastro do novo professor. 
  | 6. Informa que o professor foi cadastrado com sucesso.
  
-##### 4.2 Fluxo de Exceção
+##### 3.2 Fluxo de Exceção
 
 **FE01**: No passo 6 do fluxo principal o sistema verifica os dados informados. Caso algum campo não atenda às Regras de Negócio [\[RN13\]](Regras-de-negócio#professores), o sistema exibe uma mensagem informando o erro ocorrido e volta ao passo 2 do fluxo principal.
