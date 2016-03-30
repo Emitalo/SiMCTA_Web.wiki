@@ -1,15 +1,4 @@
-# **Especificação de caso de Uso - Consultar Pacote**
-
-##  ***SiMCTA***
-   
-### **Versão 1.0**
-
-### Histórico da Revisão
-Data|Versão|Descrição|Autor
------|------|---------|-------
-| 09/10/2015 | 1.0 | Especificação do Caso de Uso | Edson Gomes |  
-
-#### 1. Caso de Uso: UC07 - Consultar Pacote
+#### 1. Consultar Pacote
 
 ##### 1.1 Breve Descrição
 Este caso de uso permite ao Funcionário consultar um pacote para visualizar as informações sobre o pacote.
@@ -18,7 +7,7 @@ Sistema SiMCTA
 ##### 1.3 Nível
 Objetivo do usuário
 ##### 1.4 Ator Principal
-Funcionário: representa o Secretário e o Diretor.
+Funcionário.
 #### 2. Pré-Condições
 Não há.
 #### 3. Pós-Condições
@@ -28,21 +17,23 @@ Não há.
 Ator | Sistema
 ----|----
  1. Seleciona opção que permite consultar um pacote ou listar os pacotes.|
- | 2. Exibe lista de pacotes cadastrados.
+ | 2. Exibe lista de pacotes cadastrados e ativos.
  3. Escolhe opção que permite visualizar os dados de um pacote.|
  | 4. Exibe os dados do pacote.
 
 ##### 4.2 Fluxos Alternativos
 
-**FA01 – Pesquisar Curso**
+**FA01 – Pesquisar Pacote**
 
-Ator | Sistema
-----|----
- 1.1 Insere um nome ou parte do nome do(s) pacotes(s) que deseja consultar e seleciona a opção que permite pesquisar.|
- | 1.2 Pesquisa o nome do pacote e exibe uma lista com o(s) pacote(s) encontrado(s). [FE01]
- 1.3 Escolhe opção que permite visualizar os dados do pacote.|
- | 4. Exibe os dados do pacote.
+ 1a. Ator insere um nome ou parte do nome do(s) pacotes(s) que deseja consultar e seleciona a opção que permite pesquisar.
+ 1b. Pesquisa o nome do pacote e exibe uma lista com o(s) pacote(s) encontrado(s). [FE01]
+ 1c. Volta para o passo 3 do fluxo principal
 
+**FA02 – Lista de Pacotes desativados**
+
+ 1a. Ator seleciona opção que permite consultar um pacote ou listar os pacotes.
+ 1b. Sistema exibe lista com o(s) pacote(s) desativado(s). 
+ 1c. Volta para o passo 3 do fluxo principal
 ##### 4.3 Fluxo de Exceção
 **FA01 – Pesquisa Não encontrou resultados**
 
