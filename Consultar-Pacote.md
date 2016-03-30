@@ -2,18 +2,11 @@
 
 ##### 1.1 Breve Descrição
 Este caso de uso permite ao Funcionário consultar um pacote para visualizar as informações sobre o pacote.
-##### 1.2 Escopo
-Sistema SiMCTA
-##### 1.3 Nível
-Objetivo do usuário
-##### 1.4 Ator Principal
-Funcionário.
-#### 2. Pré-Condições
+
+#### 2. Pós-Condições
 Não há.
-#### 3. Pós-Condições
-Não há.
-#### 4. Fluxo de Eventos
-##### 4.1 Fluxo Básico
+#### 3. Fluxo de Eventos
+##### 3.1 Fluxo Básico
 Ator | Sistema
 ----|----
  1. Seleciona opção que permite consultar um pacote ou listar os pacotes.|
@@ -21,7 +14,7 @@ Ator | Sistema
  3. Escolhe opção que permite visualizar os dados de um pacote.|
  | 4. Exibe os dados do pacote.
 
-##### 4.2 Fluxos Alternativos
+##### 3.2 Fluxos Alternativos
 
 **FA01 – Pesquisar Pacote**
 
@@ -38,7 +31,7 @@ Ator | Sistema
  1b. Sistema exibe lista com o(s) pacote(s) desativado(s). 
 
  1c. Volta para o passo 3 do fluxo principal
-##### 4.3 Fluxo de Exceção
+##### 3.3 Fluxo de Exceção
 **FA01 – Pesquisa Não encontrou resultados**
 
 1.2.1 – Sistema não encontra resultados para a pesquisa e exibe mensagem informando que não foram encontrados resultados para a pesquisa.
