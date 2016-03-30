@@ -20,7 +20,7 @@ Não há.
 ##### 4.1 Fluxo Básico
 Ator | Sistema
 -----|----
- 1. Seleciona opção que permite visualizar as turmas.| [FA01][FA02]
+ 1. Seleciona opção que permite visualizar as turmas.[FA01][FA02]|
  | 2. Sistema exibe as turmas ativas.
  3. Seleciona a turma.|
  | 4. Sistema exibe os dados da turma selecionada. 
