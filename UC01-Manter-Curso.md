@@ -1,4 +1,4 @@
-O caso de uso Manter Curso contempla as funcionalidades de Cadastro, Alteração, Consulta e Alteração do Status. Cada uma das funcionalidades foram detalhadas como um outro caso de uso e podem ser acessadas pelos _links_ abaixo.
+O caso de uso Manter Curso contempla as funcionalidades de Cadastro, Alteração, Consulta e Alteração do Status. Cada uma das funcionalidades foram detalhadas como caso de uso e podem ser acessadas pelos _links_ abaixo.
 
 [1.Cadastrar Curso](Cadastrar-Curso)
 
