@@ -28,7 +28,9 @@ Ator | Sistema
 **FA02**- Professores desativados
 
 2a. Ator seleciona a opção de visualizar professores desativados
+
 2b. Sistema exibe a lista de professores desativados
+
 2c. Volta para o passo 3 do fluxo básico
 
 ##### 3.3 Fluxo de Exceção
