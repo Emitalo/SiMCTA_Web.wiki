@@ -3,21 +3,11 @@
 ##### 1.1 Breve Descrição
 Este caso de uso permite ao Funcionário consultar um curso já cadastrado para visualizar os cursos existentes.
 
-##### 1.2 Escopo
-Sistema SiMCTA
-##### 1.3 Nível
-Objetivo do usuário
-##### 1.4 Ator Principal
-Funcionário
-
-#### 2. Pré-Condições
+#### 2. Pós-Condições
 Não há.
 
-#### 3. Pós-Condições
-Não há.
-
-#### 4. Fluxo de Eventos
-##### 4.1 Fluxo Básico
+#### 3. Fluxo de Eventos
+##### 3.1 Fluxo Básico
 Ator | Sistema
 -----|----
 1. Seleciona opção que permite a consulta de um curso. | 
@@ -25,7 +15,7 @@ Ator | Sistema
 3. Escolhe o curso a ser consultado através da lista. |
  | 4. Exibe os dados do curso escolhido.
 
-##### 4.2 Fluxos Alternativos
+##### 3.2 Fluxos Alternativos
 
 **FA01-** Acessa o curso pela lista
 
@@ -41,7 +31,7 @@ Ator | Sistema
 
 2b. Volta para o passo 3 do fluxo básico.
 
-##### 4.3 Fluxo de Exceção
+##### 3.3 Fluxo de Exceção
 
 **FE01**- Curso não encontrado
 
