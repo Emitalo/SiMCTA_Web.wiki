@@ -1,28 +1,16 @@
-# **Especificação de caso de Uso - Cadastrar Curso**
-
-##  ***SiMCTA***
-   
-### **Versão 1.0**
-
-### Histórico da Revisão
-Data|Versão|Descrição|Autor
------|------|---------|-------
-08/09/2015| 1.0 | Modelagem inicial do caso de uso | Edson Gomes e Hugo Martins
-12/09/2015| 1.1 | Reestruturação dos fluxos | Ítalo Paiva
-
-#### 1. Caso de Uso: UC01 - Cadastrar Curso
+#### 1. Cadastrar Curso
 
 ##### 1.1 Breve Descrição
-Este caso de uso permite ao diretor cadastrar um novo curso para manter os dados dos cursos existentes da escola no sistema.
+Este caso de uso permite ao funcionário cadastrar um novo curso para manter os dados dos cursos existentes da escola no sistema.
 
 ##### 1.2 Escopo
 Sistema SiMCTA
 ##### 1.3 Nível
 Objetivo do usuário
 ##### 1.4 Ator Principal
-Diretor
+Funcionário
 #### 2. Pré-Condições
-Diretor estar autenticado.
+Funcionário estar autenticado.
 #### 3. Pós-Condições
 Novo curso registrado.
 
