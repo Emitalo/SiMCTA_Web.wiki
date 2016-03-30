@@ -16,7 +16,7 @@
 
 [UC08 - Fechar Turma](UC08-Fechar-Turma)
 
-[UC09 - Matricular alunos na turma](UC09-Fechar-Turma)
+[UC09 - Matricular alunos na turma](UC09-Matricula-alunos-na-turma)
 
 [UC10 - Matricular aluno em novo curso](UC10-Matricular-aluno-novo-curso)
 
