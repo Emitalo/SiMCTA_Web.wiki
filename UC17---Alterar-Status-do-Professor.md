@@ -26,3 +26,6 @@ Ator | Sistema
 1c. Confirma ativação do professor. 
 
 1d. Informa a ativação do professor. 
+
+##### 3.2 Fluxo de Exceção
+Não há.
