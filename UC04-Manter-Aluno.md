@@ -1,7 +1,7 @@
 #### 1. Caso de Uso: UC04 - Manter Aluno
 
 ##### 1.1 Breve Descrição
-Este caso de uso permite ao funcionário realizar o Cadastro, Alteração, Consulta e Alteração do Status do Aluno. 
+Este caso de uso permite ao funcionário realizar a Matrícula, Alteração, Consulta e Alteração do Status do Aluno. 
 
 ##### 1.2 Escopo
 Sistema SiMCTA
