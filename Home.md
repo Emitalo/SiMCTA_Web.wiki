@@ -13,6 +13,12 @@
 
 > [Diagramas de Caso de Uso](Diagramas-de-caso-de-uso)
 
+
+##### Relato sobre o Paradigma
+
+> [Uso do Grails](Uso-do-Grails)
+
+
 ### Equipe do projeto:
 
 Membro|Usuário no git
