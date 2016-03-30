@@ -18,5 +18,3 @@
 
 [UC09 - Matricular alunos na turma](UC09-Matricular-alunos-na-turma)
 
-[UC10 - Matricular aluno em novo curso](UC10-Matricular-aluno-em-novo-curso)
-
