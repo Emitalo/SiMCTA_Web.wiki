@@ -1,15 +1,4 @@
-# **Especificação de Caso de Uso - Fechar turma**
-
-##  ***SiMCTA***
-
-### **Versão 1.0**
-
-### Histórico da Revisão
-Data|Versão|Descrição|Autor
------|------|---------|-------
-19/11/2015| 1.0 | Especificação do caso de uso | Emilie Morais
-
-#### 1. Caso de Uso: UC22 - Fechar turma
+#### 1. Caso de Uso: UC08 - Fechar turma
 
 ##### 1.1 Breve Descrição
 
@@ -22,11 +11,11 @@ Sistema SiMCTA
 Objetivo do usuário
 
 ##### 1.4 Ator Principal
-Funcionário: representa o Secretário e o Diretor. 
+Funcionário. 
 
 #### 2. Pré-Condições
 
-A turma deve estar aberta.
+A turma deve estar aberta e o funcionário deve estar autenticado. 
 
 #### 3. Pós-Condições
 
