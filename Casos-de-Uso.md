@@ -12,7 +12,7 @@
 
 [UC06 - Consultar Turma](UC06-Consultar-Turma)
 
-[UC07 - Editar Turma](UC07-Editar-Turma)
+[UC07 - Alterar Turma](UC07-Alterar-Turma)
 
 [UC08 - Fechar Turma](UC08-Fechar-Turma)
 
