@@ -15,7 +15,7 @@ Funcionário estar autenticado.
 #### 4. Fluxo de Eventos
 Os fluxos de eventos para cada uma das funcionalidades foram detalhadas separadamente (como casos de uso) e podem ser acessadas pelos _links_ abaixo.
 
-[1.Cadastrar Aluno](Cadastrar-Aluno)
+[1.Matricular Aluno](Matricular-Aluno)
 
 [2.Alterar Aluno](Alterar-Aluno)
 
