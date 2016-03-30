@@ -11,7 +11,7 @@ As informações desejadas do professor devem ter sido alteradas com sucesso.
 ##### 3.1 Fluxo Básico
 Ator | Sistema
 -----|----
- | 1. Executa o comportamento do caso de uso [UC16 - Consultar Professor](UC16---Consultar-Professor)
+ | 1. Executa o comportamento de [Consultar Professor](Consultar-Professor)
 2. Seleciona opção que permite a alteração dos dados do professor. |
 3. Preenche os novos dados e solicita a alteração dos dados do professor. [ \[RN14\] ](Regras-de-negócio#professores) |
  | 4. Verifica os dados informados. [ \[RN13\] ](Regras-de-negócio#professores)[FE01]
