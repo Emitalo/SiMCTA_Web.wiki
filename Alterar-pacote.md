@@ -3,22 +3,11 @@
 ##### 1.1 Breve Descrição
 
 Este caso de uso permite ao Funcionário alterar as informações de um pacote para manter atualizado o preço e cursos dos pacotes oferecidos aos clientes.
-
-##### 1.2 Escopo
-Sistema SiMCTA
-##### 1.3 Nível
-Objetivo do usuário
-##### 1.4 Ator Principal
-Funcionário.
-#### 2. Pré-Condições
-
-O Funcionário deve estar corretamente autenticado no sistema.
-
-#### 3. Pós-Condições
+#### 2. Pós-Condições
 Pacote alterado.
 
-#### 4. Fluxo de Eventos
-##### 4.1 Fluxo Básico
+#### 3. Fluxo de Eventos
+##### 3.1 Fluxo Básico
 Ator | Sistema
 -----|----
 1. Seleciona opção que permite a alteração dos dados do pacote. |
@@ -28,10 +17,10 @@ Ator | Sistema
  | 5. Altera os dados do pacote.
  | 6. Informa que o pacote foi alterado.
 
-##### 4.2 Fluxos Alternativos
+##### 3.2 Fluxos Alternativos
 
 Não há fluxos alternativos.
 
-##### 4.3 Fluxo de Exceção
+##### 3.3 Fluxo de Exceção
 
 **FE01** - No passo 4 do fluxo principal o sistema verifica os dados informados. Caso algum campo não atenda à Regra de Negócio [RN04 e RN05](Regras-de-negócio#pacotes), o sistema exibe uma mensagem informando o erro ocorrido e volta ao passo 2 do fluxo principal.
