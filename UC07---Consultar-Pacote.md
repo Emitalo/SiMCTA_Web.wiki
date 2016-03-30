@@ -26,13 +26,17 @@ Ator | Sistema
 **FA01 – Pesquisar Pacote**
 
  1a. Ator insere um nome ou parte do nome do(s) pacotes(s) que deseja consultar e seleciona a opção que permite pesquisar.
+
  1b. Pesquisa o nome do pacote e exibe uma lista com o(s) pacote(s) encontrado(s). [FE01]
+
  1c. Volta para o passo 3 do fluxo principal
 
 **FA02 – Lista de Pacotes desativados**
 
  1a. Ator seleciona opção que permite consultar um pacote ou listar os pacotes.
+
  1b. Sistema exibe lista com o(s) pacote(s) desativado(s). 
+
  1c. Volta para o passo 3 do fluxo principal
 ##### 4.3 Fluxo de Exceção
 **FA01 – Pesquisa Não encontrou resultados**
