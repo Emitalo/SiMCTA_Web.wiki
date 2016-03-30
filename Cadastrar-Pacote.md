@@ -1,28 +1,16 @@
-# **Especificação de caso de Uso - Cadastrar Pacote**
-
-##  ***SiMCTA***
-   
-### **Versão 1.0**
-
-### Histórico da Revisão
-Data|Versão|Descrição|Autor
------|------|---------|-------
-20/09/2015| 1.0 |Criação da especificação |Emilie Morais  
-24/09/2015| 1.1 |Ajuste dos dados do pacote|Emilie Morais
-
-#### 1. Caso de Uso: UC01 - Cadastrar Pacote
+#### 1. Cadastrar Pacote
 
 ##### 1.1 Breve Descrição
-Este caso de uso permite ao Diretor cadastrar um pacote de cursos para oferecer um conjunto de cursos com desconto.
+Este caso de uso permite ao Funcionário cadastrar um pacote de cursos para oferecer um conjunto de cursos com desconto.
 
 ##### 1.2 Escopo
 Sistema SiMCTA
 ##### 1.3 Nível
 Objetivo do usuário
 ##### 1.4 Ator Principal
-Diretor
+Funcionário
 #### 2. Pré-Condições
-Diretor estar autenticado.
+Funcionário estar autenticado.
 #### 3. Pós-Condições
 Novo Pacote registrado.
 
