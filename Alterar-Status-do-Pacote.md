@@ -27,6 +27,9 @@ Ator | Sistema
 ##### 4.2 Fluxos Alternativos
 **FA01 - Pacote está desativo**
 1a. Ator seleciona opção que permite ativar o pacote. 
+
 1b. Pede uma confirmação da ativação do pacote.
-1c. Confirma ativação do pacote. |
+
+1c. Confirma ativação do pacote. 
+
 1d. Informa a ativação do pacote. 
