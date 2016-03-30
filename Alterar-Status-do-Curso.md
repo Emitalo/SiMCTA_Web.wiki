@@ -30,6 +30,9 @@ Ator | Sistema
 FA01- Curso está desativado
 
 1a. Ator seleciona opção que permite ativar o curso. 
+
 1b. Sistema pede uma confirmação da ativação do curso.
+
 1c. Confirma ativação do curso. 
+
 1d. Informa a ativação do curso. 
