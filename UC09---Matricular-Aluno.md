@@ -18,6 +18,8 @@ Ator | Sistema
  | 6. Registra a matrícula do novo aluno. [\[RN11\]](Regras-de-negócio#alunos)
  | 7. Informa que o aluno foi matriculado com sucesso.
  
-##### 4.2 Fluxo de Exceção
+##### 3.2 Fluxo Alternativo
+Não há.
+##### 3.3 Fluxo de Exceção
 
 **FE01**: No passo 6 do fluxo principal o sistema verifica os dados informados. Caso algum campo não atenda às Regras de Negócio [RN09 e RN10](Regras-de-negócio#alunos), o sistema exibe uma mensagem informando o erro ocorrido e volta ao passo 2 do fluxo principal.
