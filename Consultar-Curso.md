@@ -21,7 +21,7 @@ Não há.
 Ator | Sistema
 -----|----
 1. Seleciona opção que permite a consulta de um curso. | 
- | 2. Exibe lista de cursos cadastrados. [FA01]
+ | 2. Exibe lista de cursos cadastrados e ativos. [FA01]
 3. Escolhe o curso a ser consultado através da lista. |
  | 4. Exibe os dados do curso escolhido.
 
@@ -29,12 +29,19 @@ Ator | Sistema
 
 **FA01-** Acessa o curso pela lista
 
-2a. Ator digita o nome do curso a ser consultado. [FE01]
+1a. Ator digita o nome do curso a ser consultado. [FE01]
 
-2b. Sistema apresenta lista filtrada de acordo com o nome digitado
+1b. Sistema apresenta lista filtrada de acordo com o nome digitado
 
-2c. Volta para o passo 3 do fluxo básico.
+1c. Volta para o passo 3 do fluxo básico.
 
+**FA02-** Acessa um curso desativado pela lista de desativados
+
+2a. Sistema apresenta lista de cursos desativados
+
+2b. Ator escolhe o curso a ser consultado através da lista. 
+
+2c. Sistema exibe os dados do curso escolhido.
 ##### 4.3 Fluxo de Exceção
 
 **FE01**- Curso não encontrado
