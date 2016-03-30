@@ -1,29 +1,17 @@
-# **Especificação de caso de Uso - Alterar Curso**
-
-##  ***SiMCTA***
-   
-### **Versão 1.0**
-
-### Histórico da Revisão
-Data|Versão|Descrição|Autor
------|------|---------|-------
-08/09/2015| 1.0 | Modelagem inicial do caso de uso | Edson Gomes e Hugo Martins
-12/09/2015| 1.1 | Reestruturação dos fluxos | Ítalo Paiva
-
-#### 1. Caso de Uso: UC02 - Alterar Curso
+#### 1.  Alterar Curso
 
 ##### 1.1 Breve Descrição
-Este caso de uso permite ao Diretor alterar um curso já cadastrado para atualizar suas informações.
+Este caso de uso permite ao funcionário alterar um curso já cadastrado para atualizar suas informações.
 
 ##### 1.2 Escopo
 Sistema SiMCTA
 ##### 1.3 Nível
 Objetivo do usuário
 ##### 1.4 Ator Principal
-Diretor.
+Funcionário.
 
 #### 2. Pré-Condições
-O curso a ser alterado já deve ter sido selecionado e o Diretor deve estar corretamente autenticado.
+O curso a ser alterado já deve ter sido selecionado e o funcionário deve estar corretamente autenticado.
 
 #### 3. Pós-Condições
 Informações do curso alteradas.
