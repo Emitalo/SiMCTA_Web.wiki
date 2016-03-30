@@ -1,17 +1,4 @@
-# **Especificação de caso de Uso - Consultar Curso**
-
-##  ***SiMCTA***
-
-### **Versão 1.0**
-
-### Histórico da Revisão
-Data|Versão|Descrição|Autor
------|------|---------|-------
-08/09/2015| 1.0 | Modelagem inicial do caso de uso | Edson Gomes e Hugo Martins
-10/09/2015| 1.1 | Adição do fluxo alternativo | Emilie Morais
-07/09/2015|1.2| Ajuste no fluxo básica para corresponder a mudança solicitada|Emilie Morais
-
-#### 1. Caso de Uso: UC03 - Consultar Curso
+#### 1. Consultar Curso
 
 ##### 1.1 Breve Descrição
 Este caso de uso permite ao Funcionário consultar um curso já cadastrado para visualizar os cursos existentes.
@@ -21,7 +8,7 @@ Sistema SiMCTA
 ##### 1.3 Nível
 Objetivo do usuário
 ##### 1.4 Ator Principal
-Funcionário: representa o Secretário e o Diretor. 
+Funcionário
 
 #### 2. Pré-Condições
 Não há.
