@@ -39,9 +39,8 @@ Ator | Sistema
 
 2a. Sistema apresenta lista de cursos desativados
 
-2b. Ator escolhe o curso a ser consultado através da lista. 
+2b. Volta para o passo 3 do fluxo básico.
 
-2c. Sistema exibe os dados do curso escolhido.
 ##### 4.3 Fluxo de Exceção
 
 **FE01**- Curso não encontrado
