@@ -1,15 +1,4 @@
-# **Especificação de caso de Uso - Matricular aluno em novo curso**
-
-##  ***SiMCTA***
-
-### **Versão 1.0**
-
-### Histórico da Revisão
-Data|Versão|Descrição|Autor
------|------|---------|-------
-09/10/2015| 1.0 | Especificação do caso de uso | Edson Gomes
-
-#### 1. Caso de Uso: UC13 - Matricular Aluno em novo curso
+#### 1. Caso de Uso: UC10 - Matricular Aluno em novo curso
 
 ##### 1.1 Breve Descrição
 Este caso de uso permite ao Funcionário cadastrar um aluno já matriculado em um novo curso.
@@ -19,10 +8,10 @@ Sistema SiMCTA
 ##### 1.3 Nível
 Objetivo do usuário
 ##### 1.4 Ator Principal
-Funcionário: representa o Secretário e o Diretor. 
+Funcionário. 
 
 #### 2. Pré-Condições
-Usuário já encontrou o aluno por meio do Caso de Uso Consultar Aluno.
+Aluno deve ter sido encontrado e Funcionário deve estar autenticado.
 
 #### 3. Pós-Condições
 Não há.
