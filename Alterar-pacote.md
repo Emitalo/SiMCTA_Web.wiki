@@ -1,31 +1,21 @@
-# **Especificação de caso de Uso - Alterar Pacote**
-
-##  ***SiMCTA***
-   
-### **Versão 1.0**
-
-### Histórico da Revisão
-Data|Versão|Descrição|Autor
------|------|---------|-------
-21/09/15| 1.0 | Criação do documento | Ítalo Paiva
-
-#### 1. Caso de Uso: UC06 - Alterar Pacote
+#### 1. Alterar Pacote
 
 ##### 1.1 Breve Descrição
 
-Este caso de uso permite ao Diretor alterar as informações de um pacote para manter atualizado o preço e cursos dos pacotes oferecidos aos clientes.
+Este caso de uso permite ao Funcionário alterar as informações de um pacote para manter atualizado o preço e cursos dos pacotes oferecidos aos clientes.
 
 ##### 1.2 Escopo
 Sistema SiMCTA
 ##### 1.3 Nível
 Objetivo do usuário
 ##### 1.4 Ator Principal
-Diretor.
+Funcionário.
 #### 2. Pré-Condições
 
-O Diretor deve estar corretamente autenticado no sistema.
+O Funcionário deve estar corretamente autenticado no sistema.
 
 #### 3. Pós-Condições
+Pacote alterado.
 
 #### 4. Fluxo de Eventos
 ##### 4.1 Fluxo Básico
