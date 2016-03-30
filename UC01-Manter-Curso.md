@@ -1,4 +1,19 @@
-O caso de uso Manter Curso contempla as funcionalidades de Cadastro, Alteração, Consulta e Alteração do Status. Cada uma das funcionalidades foram detalhadas como caso de uso e podem ser acessadas pelos _links_ abaixo.
+#### 1. UC01 - Manter Curso
+
+##### 1.1 Breve Descrição
+Este caso de uso permite ao funcionário realizar o Cadastro, Alteração, Consulta e Alteração do Status do Curso. 
+
+##### 1.2 Escopo
+Sistema SiMCTA
+##### 1.3 Nível
+Objetivo do usuário
+##### 1.4 Ator Principal
+Funcionário
+#### 2. Pré-Condições
+Funcionário estar autenticado.
+
+#### 4. Fluxo de Eventos
+Os fluxos de eventos para cada uma das funcionalidades foram detalhadas separadamente (como casos de uso) e podem ser acessadas pelos _links_ abaixo.
 
 [1.Cadastrar Curso](Cadastrar-Curso)
 
