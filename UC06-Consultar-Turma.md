@@ -1,15 +1,4 @@
-# **Especificação de caso de Uso - Consultar turma**
-
-##  ***SiMCTA***
-
-### **Versão 1.0**
-
-### Histórico da Revisão
-Data|Versão|Descrição|Autor
------|------|---------|-------
-22/11/2015| 1.0 | Especificação do caso de uso | Edson Gomes
-
-#### 1. Caso de Uso: UC20 - Consultar turma
+#### 1. Caso de Uso: UC06 - Consultar turma
 
 ##### 1.1 Breve Descrição
 Este caso de uso permite ao Funcionário consultar uma turma já cadastrada.
@@ -19,10 +8,10 @@ Sistema SiMCTA
 ##### 1.3 Nível
 Objetivo do usuário
 ##### 1.4 Ator Principal
-Funcionário: representa o Secretário e o Diretor. 
+Funcionário. 
 
 #### 2. Pré-Condições
-Não há.
+Funcionário estar autenticado.
 
 #### 3. Pós-Condições
 Não há.
@@ -31,12 +20,29 @@ Não há.
 ##### 4.1 Fluxo Básico
 Ator | Sistema
 -----|----
- 1. Seleciona opção que permite consultar as turmas.| 
- | 2. Sistema exibe as opções de busca.
- 3. Usuário escolhe opção de busca, insere os dados para a busca e envia os dados.|
- | 4. Sistema exibe os resultados da busca. [FE01]
+ 1. Seleciona opção que permite visualizar as turmas.| [FA01][FA02]
+ | 2. Sistema exibe as turmas ativas.
+ 3. Seleciona a turma.|
+ | 4. Sistema exibe os dados da turma selecionada. 
 
-##### 4.2 Fluxo de Exceção
+##### 4.2 Fluxo Alternativo
+**FA01- Pesquisar turma**
+
+1a. Ator digita o código da turma a ser consultado. [FE01]
+
+1b. Sistema apresenta lista filtrada de acordo com o código digitado
+
+1c. Volta para o passo 3 do fluxo básico
+
+**FA02- Acessa uma turma desativada pela lista de desativadas**
+
+2a. Ator seleciona a opção de listar as turmas desativadas
+
+2b. Sistema apresenta lista de turmas desativados
+
+2c. Volta para o passo 3 do fluxo básico.
+
+##### 4.3 Fluxo de Exceção
 
 **FE01**- Turma não encontrada.
 
