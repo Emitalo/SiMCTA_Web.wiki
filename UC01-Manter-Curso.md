@@ -1,4 +1,4 @@
-#### 1. UC01 - Manter Curso
+#### 1. Caso de Uso: UC01 - Manter Curso
 
 ##### 1.1 Breve Descrição
 Este caso de uso permite ao funcionário realizar o Cadastro, Alteração, Consulta e Alteração do Status do Curso. 
