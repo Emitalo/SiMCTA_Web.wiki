@@ -3,19 +3,11 @@
 ##### 1.1 Breve Descrição
 Este caso de uso permite ao Funcionário cadastrar um pacote de cursos para oferecer um conjunto de cursos com desconto.
 
-##### 1.2 Escopo
-Sistema SiMCTA
-##### 1.3 Nível
-Objetivo do usuário
-##### 1.4 Ator Principal
-Funcionário
-#### 2. Pré-Condições
-Funcionário estar autenticado.
-#### 3. Pós-Condições
+#### 2. Pós-Condições
 Novo Pacote registrado.
 
-#### 4. Fluxo de Eventos
-##### 4.1 Fluxo Básico
+#### 3. Fluxo de Eventos
+##### 3.1 Fluxo Básico
 Ator | Sistema
 -----|----
  1. Seleciona a opção que permite cadastrar um pacote.|
@@ -25,11 +17,11 @@ Ator | Sistema
  |5. Registra o novo pacote. [\[RN07\]](Regras-de-negócio#pacotes)
  |6. Informa o registro do novo pacote.
 
-##### 4.2 Fluxos Alternativos
+##### 3.2 Fluxos Alternativos
 
 Não há fluxos alternativos.
 
-##### 4.3 Fluxo de Exceção
+##### 3.3 Fluxo de Exceção
 
 **FE01**: Dados incorretos
    Caso os dados sejam inválidos de acordo com a [RN04](Regras-de-negócio#pacotes) o sistema informa ao usuário sobre o dado incorreto e volta para o passo 3 do fluxo básico.
