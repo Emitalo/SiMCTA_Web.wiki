@@ -11,4 +11,4 @@
 
 ##### Relato sobre o Paradigma
 
-> [Uso do Grails](Uso-do-Grails)
+> [Uso do Grails](Relato-do-Grupo-sobre-o-Uso-do-Grails)
