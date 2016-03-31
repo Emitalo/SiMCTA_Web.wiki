@@ -9,6 +9,8 @@
 
 > [Diagramas de Caso de Uso](Diagramas-de-caso-de-uso)
 
+> [Diagrama de Classe](Diagrama-de-classe)
+
 ##### Relato sobre o Paradigma
 
 > [Uso do Grails](Relato-do-Grupo-sobre-o-Uso-do-Grails)
