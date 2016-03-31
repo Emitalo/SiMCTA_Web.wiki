@@ -11,8 +11,9 @@
 
 > [Regras de negócio](Regras-de-negócio)
 
-> [Diagramas de Caso de Uso](Diagramas-de-caso-de-uso)
+> [Diagrama de Caso de Uso](Diagramas-de-caso-de-uso)
 
+> [Diagrama de Classe](Diagrama-de-classe)
 
 ##### Relato sobre o Paradigma
 
