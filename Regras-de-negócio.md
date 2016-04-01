@@ -53,16 +53,14 @@ RN08|Não é permitido alterar a duração do pacote.
 ##### Alunos
 ID| Descrição
 -----|----------------------------------------------------------------
-RN09| Para a matrícula de um aluno devem ser informados os seguintes dados: nome do aluno, CPF do aluno, RG do aluno (número do RG, órgão emissor, unidade federativa (UF)), data de nascimento do aluno, endereço do aluno (logradouro, número, complemento, cidade, cep), um número de telefone, nome do mãe do aluno, nome do pai do aluno e e-mail do aluno (vide [Regras para os campos do Aluno](Regras-de-negócio#regras-para-os-campos-do-aluno-e-professor)).
-RN10| No ato de matrícula do aluno já devem ser informados os cursos ou pacotes que serão contratados por aquele aluno, não podendo haver alunos que não estejam vinculados a um curso ou pacote.
+RN09| Para a matrícula de um aluno devem ser informados os seguintes dados: nome do aluno, CPF do aluno, RG do aluno, data de nascimento do aluno, endereço do aluno (logradouro, número, complemento, cidade, cep), um número de telefone, nome do mãe do aluno, nome do pai do aluno e e-mail do aluno (vide [Regras para os campos do Aluno](Regras-de-negócio#regras-para-os-campos-do-aluno-e-professor)).
+RN10| No ato de matrícula do aluno já devem ser informados os cursos ou pacotes que serão contratados por aquele aluno.
 RN11| A data da matrícula do aluno no curso deve ser registrada.
-RN12| O CPF e o RG (número do RG, órgão emissor e UF) do aluno não podem ser alterados.
 
 ##### Professores
 ID| Descrição
 -----|----------------------------------------------------------------
-RN13| Para o cadastro de um professor devem ser informados os seguintes dados: nome do professor, CPF do professor, RG do professor (número do RG, órgão emissor, unidade federativa (UF)), data de nascimento do professor, endereço do professor (logradouro, número, complemento, cidade, cep), um número de telefone, nome do mãe do professor, nome do pai do professor, e-mail do professor e qualificação profissional (vide [Regras para os campos do aluno e professor](Regras-de-negócio#regras-para-os-campos-do-aluno-e-professor)).
-RN14| O CPF e o RG (número do RG, órgão emissor e UF) do professor não podem ser alterados.
+RN12| Para o cadastro de um professor devem ser informados os seguintes dados: nome do professor, CPF do professor, RG do professor, data de nascimento do professor, endereço do professor (logradouro, número, complemento, cidade, cep), um número de telefone, nome do mãe do professor, nome do pai do professor, e-mail do professor e qualificação profissional (vide [Regras para os campos do aluno e professor](Regras-de-negócio#regras-para-os-campos-do-aluno-e-professor)).
 
 ##### Regras para os campos do Aluno e Professor:
 Campo| Formato| Obrigatoriedade| Valor 
@@ -70,8 +68,6 @@ Campo| Formato| Obrigatoriedade| Valor
 Nome|Texto|Sim| - 
 CPF|Número|Sim| Padrão: 000.000.000-00 (com validação dos dígitos) 
 Número do RG|Número|Sim| - 
-Órgão emissor do RG|Texto|Sim| - 
-Unidade federativa do RG | Texto | Sim | Padrão: AA
 Data de nascimento| Data | Sim | Padrão: dd/mm/aaaa
 Logradouro| Texto | Sim | -
 Número do endereço| Número | Sim | Padrão: 0000
@@ -87,21 +83,21 @@ Qualificação (apenas para o professor)| Texto| Sim| -
 ##### Turmas
 ID| Descrição
 -----|----------------------------------------------------------------
-RN15| Para a criação de uma turma devem ser informados os seguintes dados: nome do curso, nome do professor, turno, data de início (vide [Regras para os campos da turma](Regras-de-negócio#regras-para-os-campos-da-turma)).
-RN16| O código identificador da turma deve ser gerado pelo sistema sendo formado pelo primeiro nome do curso, mais a abreviação do turno e a data de início (dia, mês e ano (2 últimos dígitos)).(vide [Regras para os campos da turma](Regras-de-negócio#regras-para-os-campos-da-turma)).
-RN17| Os turnos possíveis são: Matutino, Vespertino e Noturno.
-RN18| A data de término da turma deve ser gerada automaticamente a partir da data de início e da duração do curso.
-RN19| O código identificador da turma e o nome do curso não podem ser alterados, os demais dados, nome do professor, turno, data de início e data de término, podem ser alterados.
-RN20| Somente os alunos matriculados em um curso podem ser matriculados nas turmas daquele curso.
+RN13| Para a criação de uma turma devem ser informados os seguintes dados: nome do curso, nome do professor, turno, data de início (vide [Regras para os campos da turma](Regras-de-negócio#regras-para-os-campos-da-turma)).
+RN14| O código identificador da turma deve ser gerado pelo sistema sendo formado pelo primeiro nome do curso, mais a abreviação do turno e a data de início (dia, mês e ano (2 últimos dígitos)).(vide [Regras para os campos da turma](Regras-de-negócio#regras-para-os-campos-da-turma)).
+RN15| Os turnos possíveis são: Matutino, Vespertino e Noturno.
+RN16| A data de término da turma deve ser gerada automaticamente a partir da data de início e da duração do curso.
+RN17| O código identificador da turma e o nome do curso não podem ser alterados, os demais dados, nome do professor, turno, data de início e data de término, podem ser alterados.
+RN18| Somente os alunos matriculados em um curso podem ser matriculados nas turmas daquele curso.
 
 ##### Situação acadêmica do aluno
 ID| Descrição
 -----|----------------------------------------------------------------
-RN21| Os campos de situação acadêmica são: número de faltas, nota, situação.
-RN22| O número de faltas não pode ultrapassar o número de dias de duração da turma.
-RN23| As notas devem ser registradas no formato descrito nas (vide [Regras para os campos da situação acadêmica](Regras-de-negócio#regras-para-os-campos-da-situa%C3%A7%C3%A3o-acad%C3%AAmicaa)).
-RN24| A situação pode ser APROVADO ou REPROVADO devendo ser registrada automaticamente a partir das faltas e da nota.
-RN25| Para a situação ser APROVADO o aluno deve possuir um número de faltas inferior a 25% do total de dias de duração da turma e a nota deve ser maior ou igual a 5.   
+RN19| Os campos de situação acadêmica são: número de faltas, nota, situação.
+RN20| O número de faltas não pode ultrapassar o número de dias de duração da turma.
+RN21| As notas devem ser registradas no formato descrito nas (vide [Regras para os campos da situação acadêmica](Regras-de-negócio#regras-para-os-campos-da-situa%C3%A7%C3%A3o-acad%C3%AAmicaa)).
+RN22| A situação pode ser APROVADO ou REPROVADO devendo ser registrada automaticamente a partir das faltas e da nota.
+RN23| Para a situação ser APROVADO o aluno deve possuir um número de faltas inferior a 25% do total de dias de duração da turma e a nota deve ser maior ou igual a 5.   
 
 ##### Regras para os campos da turma:
 Campo| Formato| Obrigatoriedade| Valor 
