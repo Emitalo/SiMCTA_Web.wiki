@@ -11,6 +11,7 @@
 
 > [Diagrama de Classe](Diagrama-de-classe)
 
-##### Relato sobre o Paradigma
+##### Relato do Grupo
 
-> [Uso do Grails](Relato-sobre-o-Paradigma-e-o-Uso-do-Grails)
+> [O Paradigma e o Uso do Grails](Relato-sobre-o-Paradigma-e-o-Uso-do-Grails)
+
