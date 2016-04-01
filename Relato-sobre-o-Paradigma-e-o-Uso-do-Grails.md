@@ -7,7 +7,7 @@ O paradigma foi bastante adequado ao domínio escolhido visto que as funcionalid
 
 A utilização do Grails, no geral, foi bastante positiva. Como consequência do próprio paradigma a produtividade aumentou, facilitando a construção do sistema. O tempo de desenvolvimento foi de duas semanas enquanto o mesmo sistema desenvolvido em Java levou três meses.
 
-Também foi observado que as classes são bem mais enxutas e a plataforma possui uma configuração minimalista. Outro ponto positivo do Grails está relacionado a sua documentação que no geral é boa. 
+Também foi observado que as classes são bem mais enxutas e a plataforma possui uma configuração minimalista. Outro ponto positivo do Grails está relacionado a sua documentação que no geral é bastante completa.
 
 Um dos pontos de atenção é a demora para executar a aplicação. Foi possível perceber que embora seja uma plataforma que aumente a produtividade acabou sendo um pouco pesada.
 
